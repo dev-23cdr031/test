@@ -1,0 +1,96 @@
+<svg viewBox="0 0 1024 600" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="1024" height="600" fill="#f5f5f5"/>
+  
+  <!-- Header -->
+  <rect width="1024" height="80" fill="#ffffff" stroke="#e0e0e0" stroke-width="1"/>
+  <circle cx="60" cy="40" r="25" fill="#1e88e5"/>
+  <text x="100" y="50" font-size="28" font-weight="bold" fill="#333">Wind Energy</text>
+  <text x="100" y="70" font-size="14" fill="#999">Real-Time Monitoring Dashboard</text>
+  
+  <!-- System Status -->
+  <circle cx="970" cy="30" r="8" fill="#4caf50"/>
+  <text x="880" y="35" font-size="12" fill="#666">System Status</text>
+  <text x="900" y="50" font-size="12" fill="#4caf50" font-weight="bold">Online</text>
+  
+  <!-- Total Generation Card -->
+  <rect x="36" y="100" width="232" height="130" rx="8" fill="#1e88e5" stroke="#1e88e5" stroke-width="1"/>
+  <circle cx="60" cy="125" r="15" fill="#ffffff" opacity="0.3"/>
+  <text x="85" y="130" font-size="14" fill="#ffffff" font-weight="bold">Total Generation</text>
+  <text x="55" y="165" font-size="32" fill="#ffffff" font-weight="bold">523.8 kW</text>
+  <text x="55" y="185" font-size="12" fill="#ffffff">Current Output</text>
+  
+  <!-- Wind Speed Card -->
+  <rect x="288" y="100" width="232" height="130" rx="8" fill="#ffffff" stroke="#e0e0e0" stroke-width="1"/>
+  <text x="310" y="130" font-size="14" fill="#666" font-weight="bold">Average Wind Speed</text>
+  <text x="310" y="175" font-size="32" fill="#1e88e5" font-weight="bold">12.5 m/s</text>
+  <text x="310" y="195" font-size="12" fill="#999">Optimal Range</text>
+  
+  <!-- Turbine Count Card -->
+  <rect x="540" y="100" width="232" height="130" rx="8" fill="#ffffff" stroke="#e0e0e0" stroke-width="1"/>
+  <text x="562" y="130" font-size="14" fill="#666" font-weight="bold">Active Turbines</text>
+  <text x="562" y="175" font-size="32" fill="#4caf50" font-weight="bold">24</text>
+  <text x="562" y="195" font-size="12" fill="#999">Operating</text>
+  
+  <!-- Capacity Factor Card -->
+  <rect x="792" y="100" width="196" height="130" rx="8" fill="#ffffff" stroke="#e0e0e0" stroke-width="1"/>
+  <text x="814" y="130" font-size="14" fill="#666" font-weight="bold">Capacity Factor</text>
+  <text x="814" y="175" font-size="32" fill="#f44336" font-weight="bold">38.2%</text>
+  <text x="814" y="195" font-size="12" fill="#999">Current</text>
+  
+  <!-- Hourly Generation Chart -->
+  <rect x="36" y="260" width="500" height="320" rx="8" fill="#ffffff" stroke="#e0e0e0" stroke-width="1"/>
+  <text x="55" y="290" font-size="16" fill="#333" font-weight="bold">Hourly Generation Profile</text>
+  
+  <!-- Line Chart -->
+  <polyline points="100,450 130,420 160,380 190,350 220,320 250,300 280,310 310,340 340,380 370,420 400,450 430,460" 
+            fill="none" stroke="#1e88e5" stroke-width="3"/>
+  
+  <!-- Grid lines -->
+  <line x1="80" y1="320" x2="450" y2="320" stroke="#e0e0e0" stroke-width="1" stroke-dasharray="5,5"/>
+  <line x1="80" y1="380" x2="450" y2="380" stroke="#e0e0e0" stroke-width="1" stroke-dasharray="5,5"/>
+  <line x1="80" y1="440" x2="450" y2="440" stroke="#e0e0e0" stroke-width="1" stroke-dasharray="5,5"/>
+  
+  <!-- Data points -->
+  <circle cx="100" cy="450" r="4" fill="#1e88e5"/>
+  <circle cx="130" cy="420" r="4" fill="#1e88e5"/>
+  <circle cx="160" cy="380" r="4" fill="#1e88e5"/>
+  <circle cx="190" cy="350" r="4" fill="#1e88e5"/>
+  <circle cx="220" cy="320" r="4" fill="#1e88e5"/>
+  <circle cx="250" cy="300" r="4" fill="#1e88e5"/>
+  <circle cx="280" cy="310" r="4" fill="#1e88e5"/>
+  <circle cx="310" cy="340" r="4" fill="#1e88e5"/>
+  <circle cx="340" cy="380" r="4" fill="#1e88e5"/>
+  <circle cx="370" cy="420" r="4" fill="#1e88e5"/>
+  <circle cx="400" cy="450" r="4" fill="#1e88e5"/>
+  <circle cx="430" cy="460" r="4" fill="#1e88e5"/>
+  
+  <!-- Y-axis labels -->
+  <text x="70" y="325" font-size="10" fill="#999">800 kW</text>
+  <text x="70" y="385" font-size="10" fill="#999">400 kW</text>
+  <text x="75" y="465" font-size="10" fill="#999">0 kW</text>
+  
+  <!-- Turbine Status Chart -->
+  <rect x="556" y="260" width="432" height="320" rx="8" fill="#ffffff" stroke="#e0e0e0" stroke-width="1"/>
+  <text x="575" y="290" font-size="16" fill="#333" font-weight="bold">Turbine Status Distribution</text>
+  
+  <!-- Status bars -->
+  <rect x="600" y="330" width="40" height="100" fill="#4caf50" opacity="0.8"/>
+  <text x="595" y="450" font-size="11" fill="#666" text-anchor="middle">Operating</text>
+  <text x="620" y="320" font-size="12" fill="#333" font-weight="bold">20</text>
+  
+  <rect x="670" y="360" width="40" height="70" fill="#ff9800" opacity="0.8"/>
+  <text x="665" y="450" font-size="11" fill="#666" text-anchor="middle">Maintenance</text>
+  <text x="690" y="350" font-size="12" fill="#333" font-weight="bold">3</text>
+  
+  <rect x="740" y="395" width="40" height="35" fill="#f44336" opacity="0.8"/>
+  <text x="735" y="450" font-size="11" fill="#666" text-anchor="middle">Offline</text>
+  <text x="760" y="385" font-size="12" fill="#333" font-weight="bold">1</text>
+  
+  <!-- Legend -->
+  <rect x="700" y="340" width="180" height="80" rx="4" fill="#ffffff" stroke="#1e88e5" stroke-width="2"/>
+  <text x="715" y="360" font-size="12" fill="#333" font-weight="bold">Wind Speed</text>
+  <text x="715" y="378" font-size="11" fill="#666">Peak: 14.2 m/s</text>
+  <text x="715" y="395" font-size="11" fill="#666">Min: 8.1 m/s</text>
+  <text x="715" y="412" font-size="11" fill="#666">Avg: 12.5 m/s</text>
+</svg>

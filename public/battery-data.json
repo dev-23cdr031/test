@@ -1,0 +1,115 @@
+{
+  "timestamp": "2025-11-27T13:54:00Z",
+  "batteryMetrics": [
+    {
+      "id": 1,
+      "timestamp": "2025-11-27T13:54:00Z",
+      "stateOfCharge": 85.2,
+      "packVoltage": 48.5,
+      "chargeCurrent": 12.3,
+      "cellTemperature": 32.1,
+      "cellCount": 16,
+      "cycleCount": 245,
+      "healthStatus": "Good"
+    },
+    {
+      "id": 2,
+      "timestamp": "2025-11-27T13:55:00Z",
+      "stateOfCharge": 85.5,
+      "packVoltage": 48.6,
+      "chargeCurrent": 12.1,
+      "cellTemperature": 32.3,
+      "cellCount": 16,
+      "cycleCount": 245,
+      "healthStatus": "Good"
+    },
+    {
+      "id": 3,
+      "timestamp": "2025-11-27T13:56:00Z",
+      "stateOfCharge": 85.8,
+      "packVoltage": 48.7,
+      "chargeCurrent": 11.9,
+      "cellTemperature": 32.5,
+      "cellCount": 16,
+      "cycleCount": 245,
+      "healthStatus": "Good"
+    },
+    {
+      "id": 4,
+      "timestamp": "2025-11-27T13:57:00Z",
+      "stateOfCharge": 86.1,
+      "packVoltage": 48.8,
+      "chargeCurrent": 11.7,
+      "cellTemperature": 32.7,
+      "cellCount": 16,
+      "cycleCount": 245,
+      "healthStatus": "Good"
+    },
+    {
+      "id": 5,
+      "timestamp": "2025-11-27T13:58:00Z",
+      "stateOfCharge": 86.4,
+      "packVoltage": 48.9,
+      "chargeCurrent": 11.5,
+      "cellTemperature": 32.9,
+      "cellCount": 16,
+      "cycleCount": 245,
+      "healthStatus": "Good"
+    },
+    {
+      "id": 6,
+      "timestamp": "2025-11-27T13:59:00Z",
+      "stateOfCharge": 86.7,
+      "packVoltage": 49.0,
+      "chargeCurrent": 11.3,
+      "cellTemperature": 33.1,
+      "cellCount": 16,
+      "cycleCount": 245,
+      "healthStatus": "Good"
+    },
+    {
+      "id": 7,
+      "timestamp": "2025-11-27T14:00:00Z",
+      "stateOfCharge": 87.0,
+      "packVoltage": 49.1,
+      "chargeCurrent": 11.1,
+      "cellTemperature": 33.3,
+      "cellCount": 16,
+      "cycleCount": 245,
+      "healthStatus": "Good"
+    },
+    {
+      "id": 8,
+      "timestamp": "2025-11-27T14:01:00Z",
+      "stateOfCharge": 87.3,
+      "packVoltage": 49.2,
+      "chargeCurrent": 10.9,
+      "cellTemperature": 33.5,
+      "cellCount": 16,
+      "cycleCount": 245,
+      "healthStatus": "Good"
+    },
+    {
+      "id": 9,
+      "timestamp": "2025-11-27T14:02:00Z",
+      "stateOfCharge": 87.6,
+      "packVoltage": 49.3,
+      "chargeCurrent": 10.7,
+      "cellTemperature": 33.7,
+      "cellCount": 16,
+      "cycleCount": 245,
+      "healthStatus": "Good"
+    },
+    {
+      "id": 10,
+      "timestamp": "2025-11-27T14:03:00Z",
+      "stateOfCharge": 87.9,
+      "packVoltage": 49.4,
+      "chargeCurrent": 10.5,
+      "cellTemperature": 33.9,
+      "cellCount": 16,
+      "cycleCount": 245,
+      "healthStatus": "Good"
+    }
+  ]
+}

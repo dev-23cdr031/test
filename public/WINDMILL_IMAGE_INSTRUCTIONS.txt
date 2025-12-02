@@ -1,0 +1,26 @@
+WINDMILL BACKGROUND IMAGE SETUP
+================================
+
+Your home page is now configured to use: /windmill-farm.jpg
+
+TO ADD YOUR WINDMILL IMAGE:
+===========================
+
+1. Save your windmill farm image as "windmill-farm.jpg" in this folder:
+   c:\Users\sakth\Downloads\renewables-orchestration (2)\renewables-orchestration\public\
+
+2. The image should be:
+   - Format: JPG or PNG
+   - Recommended size: 1920x1080 pixels (or larger)
+   - Filename: windmill-farm.jpg
+
+3. Once saved, refresh your browser and the image will display as your home page background.
+
+The page is already configured to:
+- Cover the entire screen
+- Maintain aspect ratio
+- Center the image
+- Fix it in place while scrolling
+- Provide a professional full-screen background
+
+Your home page code is ready at: /app/page.tsx

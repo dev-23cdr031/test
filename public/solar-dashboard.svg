@@ -1,0 +1,95 @@
+<svg viewBox="0 0 1024 600" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="1024" height="600" fill="#f5f5f5"/>
+  
+  <!-- Header -->
+  <rect width="1024" height="80" fill="#ffffff" stroke="#e0e0e0" stroke-width="1"/>
+  <circle cx="60" cy="40" r="25" fill="#00bfa5"/>
+  <text x="100" y="50" font-size="28" font-weight="bold" fill="#333">Power Flow</text>
+  <text x="100" y="70" font-size="14" fill="#999">Energy Management Dashboard</text>
+  
+  <!-- System Status -->
+  <circle cx="970" cy="30" r="8" fill="#4caf50"/>
+  <text x="880" y="35" font-size="12" fill="#666">System Status</text>
+  <text x="900" y="50" font-size="12" fill="#4caf50" font-weight="bold">Online</text>
+  
+  <!-- Total Generation Card -->
+  <rect x="36" y="100" width="232" height="130" rx="8" fill="#ff9800" stroke="#ff9800" stroke-width="1"/>
+  <circle cx="60" cy="125" r="15" fill="#ffffff" opacity="0.3"/>
+  <text x="85" y="130" font-size="14" fill="#ffffff" font-weight="bold">Total Generation</text>
+  <text x="55" y="165" font-size="32" fill="#ffffff" font-weight="bold">847.5 kW</text>
+  <text x="55" y="185" font-size="12" fill="#ffffff">Current Output</text>
+  
+  <!-- Total Panels Card -->
+  <rect x="288" y="100" width="232" height="130" rx="8" fill="#ffffff" stroke="#e0e0e0" stroke-width="1"/>
+  <text x="310" y="130" font-size="14" fill="#666" font-weight="bold">Total Panels</text>
+  <text x="310" y="175" font-size="32" fill="#2196f3" font-weight="bold">410</text>
+  <text x="310" y="195" font-size="12" fill="#999">Active Units</text>
+  
+  <!-- Efficiency Card -->
+  <rect x="540" y="100" width="232" height="130" rx="8" fill="#ffffff" stroke="#e0e0e0" stroke-width="1"/>
+  <text x="562" y="130" font-size="14" fill="#666" font-weight="bold">Efficiency</text>
+  <text x="562" y="175" font-size="32" fill="#4caf50" font-weight="bold">94.5%</text>
+  <text x="562" y="195" font-size="12" fill="#999">Optimal</text>
+  
+  <!-- Temperature Card -->
+  <rect x="792" y="100" width="196" height="130" rx="8" fill="#ffffff" stroke="#e0e0e0" stroke-width="1"/>
+  <text x="814" y="130" font-size="14" fill="#666" font-weight="bold">Temperature</text>
+  <text x="814" y="175" font-size="32" fill="#f44336" font-weight="bold">28°C</text>
+  <text x="814" y="195" font-size="12" fill="#999">Ambient Temp</text>
+  
+  <!-- Department-wise Solar Generation Chart -->
+  <rect x="36" y="260" width="500" height="320" rx="8" fill="#ffffff" stroke="#e0e0e0" stroke-width="1"/>
+  <text x="55" y="290" font-size="16" fill="#333" font-weight="bold">Department-wise Solar Generation</text>
+  
+  <!-- Pie Chart -->
+  <circle cx="220" cy="420" r="90" fill="none" stroke="#e0e0e0" stroke-width="1"/>
+  
+  <!-- Pie segments -->
+  <path d="M 220 330 A 90 90 0 0 1 310 375 L 220 420 Z" fill="#2196f3" opacity="0.9"/>
+  <path d="M 310 375 A 90 90 0 0 1 260 505 L 220 420 Z" fill="#4caf50" opacity="0.9"/>
+  <path d="M 260 505 A 90 90 0 0 1 130 505 L 220 420 Z" fill="#ff9800" opacity="0.9"/>
+  <path d="M 130 505 A 90 90 0 0 1 85 420 L 220 420 Z" fill="#9c27b0" opacity="0.9"/>
+  <path d="M 85 420 A 90 90 0 0 1 130 330 L 220 420 Z" fill="#e91e63" opacity="0.9"/>
+  <path d="M 130 330 A 90 90 0 0 1 220 330 L 220 420 Z" fill="#00bfa5" opacity="0.9"/>
+  
+  <!-- Legend -->
+  <text x="330" y="360" font-size="12" fill="#2196f3" font-weight="bold">Engineering 29%</text>
+  <text x="330" y="385" font-size="12" fill="#4caf50" font-weight="bold">Science 23%</text>
+  <text x="330" y="410" font-size="12" fill="#ff9800" font-weight="bold">Administration 20%</text>
+  <text x="330" y="435" font-size="12" fill="#9c27b0" font-weight="bold">Library 17%</text>
+  <text x="330" y="460" font-size="12" fill="#e91e63" font-weight="bold">Dormitory 11%</text>
+  
+  <!-- Department-wise Consumption Chart -->
+  <rect x="556" y="260" width="432" height="320" rx="8" fill="#ffffff" stroke="#e0e0e0" stroke-width="1"/>
+  <text x="575" y="290" font-size="16" fill="#333" font-weight="bold">Department-wise Consumption</text>
+  
+  <!-- Bar Chart -->
+  <rect x="600" y="380" width="30" height="120" fill="#2196f3" opacity="0.8"/>
+  <text x="595" y="520" font-size="11" fill="#666" text-anchor="middle">Engineering</text>
+  
+  <rect x="650" y="400" width="30" height="100" fill="#4caf50" opacity="0.8"/>
+  <text x="645" y="520" font-size="11" fill="#666" text-anchor="middle">Science</text>
+  
+  <rect x="700" y="430" width="30" height="70" fill="#ff9800" opacity="0.8"/>
+  <text x="695" y="520" font-size="11" fill="#666" text-anchor="middle">Admin</text>
+  
+  <rect x="750" y="410" width="30" height="90" fill="#9c27b0" opacity="0.8"/>
+  <text x="745" y="520" font-size="11" fill="#666" text-anchor="middle">Library</text>
+  
+  <rect x="800" y="390" width="30" height="110" fill="#e91e63" opacity="0.8"/>
+  <text x="795" y="520" font-size="11" fill="#666" text-anchor="middle">Dormitory</text>
+  
+  <!-- Tooltip -->
+  <rect x="700" y="340" width="180" height="50" rx="4" fill="#ffffff" stroke="#ff9800" stroke-width="2"/>
+  <text x="715" y="360" font-size="12" fill="#333" font-weight="bold">Dormitory</text>
+  <text x="715" y="378" font-size="11" fill="#666">Consumption (kW): 180.7</text>
+  
+  <!-- Y-axis labels -->
+  <text x="570" y="395" font-size="10" fill="#999">340</text>
+  <text x="570" y="445" font-size="10" fill="#999">170</text>
+  <text x="575" y="495" font-size="10" fill="#999">0</text>
+  
+  <!-- Y-axis label -->
+  <text x="545" y="440" font-size="10" fill="#999" transform="rotate(-90 545 440)">Consumption (k)</text>
+</svg>

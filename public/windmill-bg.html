@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body { margin: 0; padding: 0; }
+canvas { display: block; }
+</style>
+</head>
+<body>
+<canvas id="canvas"></canvas>
+<script>
+const canvas = document.getElementById('canvas');
+const ctx = canvas.getContext('2d');
+
+canvas.width = 1920;
+canvas.height = 1080;
+
+// Sky gradient
+const skyGradient = ctx.createLinearGradient(0, 0, 0, canvas.height);
+skyGradient.addColorStop(0, '#87CEEB');
+skyGradient.addColorStop(0.5, '#B0E0E6');
+skyGradient.addColorStop(1, '#E0F6FF');
+ctx.fillStyle = skyGradient;
+ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+// Ground gradient
+const groundGradient = ctx.createLinearGradient(0, 700, 0, canvas.height);
+groundGradient.addColorStop(0, '#90EE90');
+groundGradient.addColorStop(1, '#228B22');
+ctx.fillStyle = groundGradient;
+ctx.fillRect(0, 700, canvas.width, 380);
+
+// Draw clouds
+function drawCloud(x, y, size) {
+  ctx.fillStyle = 'rgba(255, 255, 255, 0.8)';
+  ctx.beginPath();
+  ctx.arc(x, y, size, 0, Math.PI * 2);
+  ctx.arc(x + size * 1.5, y, size * 0.8, 0, Math.PI * 2);
+  ctx.arc(x + size * 3, y, size, 0, Math.PI * 2);
+  ctx.fill();
+}
+
+drawCloud(200, 150, 40);
+drawCloud(1600, 200, 50);
+drawCloud(900, 100, 35);
+
+// Draw sun
+ctx.fillStyle = '#FFD700';
+ctx.beginPath();
+ctx.arc(1750, 150, 60, 0, Math.PI * 2);
+ctx.fill();
+
+// Windmill tower
+ctx.fillStyle = '#8B7355';
+ctx.fillRect(900, 400, 120, 350);
+
+// Windmill head
+ctx.fillStyle = '#D3D3D3';
+ctx.beginPath();
+ctx.arc(960, 380, 80, 0, Math.PI * 2);
+ctx.fill();
+ctx.strokeStyle = '#A9A9A9';
+ctx.lineWidth = 3;
+ctx.stroke();
+
+// Draw windmill blades with rotation animation
+const time = Date.now() / 50;
+const rotation = time % 360;
+
+ctx.save();
+ctx.translate(960, 380);
+ctx.rotate((rotation * Math.PI) / 180);
+
+// Blade 1
+ctx.fillStyle = '#FFFFFF';
+ctx.fillRect(-20, -150, 40, 150);
+
+// Blade 2
+ctx.save();
+ctx.rotate(Math.PI / 2);
+ctx.fillStyle = '#F5F5F5';
+ctx.fillRect(-20, -150, 40, 150);
+ctx.restore();
+
+// Blade 3
+ctx.save();
+ctx.rotate(Math.PI);
+ctx.fillStyle = '#FFFFFF';
+ctx.fillRect(-20, -150, 40, 150);
+ctx.restore();
+
+// Blade 4
+ctx.save();
+ctx.rotate((3 * Math.PI) / 2);
+ctx.fillStyle = '#F5F5F5';
+ctx.fillRect(-20, -150, 40, 150);
+ctx.restore();
+
+// Center hub
+ctx.fillStyle = '#FF6B35';
+ctx.beginPath();
+ctx.arc(0, 0, 25, 0, Math.PI * 2);
+ctx.fill();
+
+ctx.restore();
+
+// Export as image
+canvas.toBlob(blob => {
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = 'windmill-bg.png';
+  a.click();
+});
+</script>
+</body>
+</html>

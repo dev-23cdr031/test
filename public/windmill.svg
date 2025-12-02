@@ -1,0 +1,114 @@
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="skyGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#1e90ff;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#87CEEB;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#E0F6FF;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="groundGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#7CFC00;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#228B22;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="towerGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#A0826D;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#8B7355;stop-opacity:1" />
+    </linearGradient>
+    <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="2" dy="2" stdDeviation="3" flood-opacity="0.3"/>
+    </filter>
+    <style>
+      @keyframes rotate {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      .blade-group {
+        animation: rotate 4s linear infinite;
+        transform-origin: 960px 380px;
+      }
+    </style>
+  </defs>
+  
+  <!-- Sky background -->
+  <rect width="1920" height="1080" fill="url(#skyGradient)"/>
+  
+  <!-- Ground -->
+  <rect y="700" width="1920" height="380" fill="url(#groundGradient)"/>
+  
+  <!-- Distant hills for depth -->
+  <ellipse cx="400" cy="650" rx="300" ry="100" fill="#90EE90" opacity="0.6"/>
+  <ellipse cx="1500" cy="680" rx="350" ry="120" fill="#7CFC00" opacity="0.5"/>
+  
+  <!-- Sun -->
+  <circle cx="1750" cy="150" r="70" fill="#FFD700" filter="url(#shadow)"/>
+  <circle cx="1750" cy="150" r="75" fill="#FFA500" opacity="0.2"/>
+  
+  <!-- Clouds -->
+  <g opacity="0.85">
+    <ellipse cx="250" cy="120" rx="100" ry="50" fill="#FFFFFF"/>
+    <ellipse cx="320" cy="110" rx="80" ry="45" fill="#FFFFFF"/>
+    <ellipse cx="180" cy="140" rx="70" ry="40" fill="#FFFFFF"/>
+  </g>
+  
+  <g opacity="0.75">
+    <ellipse cx="1650" cy="180" rx="120" ry="60" fill="#FFFFFF"/>
+    <ellipse cx="1740" cy="170" rx="90" ry="50" fill="#FFFFFF"/>
+    <ellipse cx="1560" cy="200" rx="80" ry="45" fill="#FFFFFF"/>
+  </g>
+  
+  <!-- Windmill Tower -->
+  <rect x="880" y="350" width="160" height="400" fill="url(#towerGradient)" stroke="#6B5344" stroke-width="2" filter="url(#shadow)"/>
+  
+  <!-- Tower details -->
+  <rect x="880" y="350" width="160" height="20" fill="#9B8B7D" opacity="0.5"/>
+  <rect x="880" y="450" width="160" height="15" fill="#9B8B7D" opacity="0.3"/>
+  <rect x="880" y="550" width="160" height="15" fill="#9B8B7D" opacity="0.3"/>
+  
+  <!-- Windmill Head/Nacelle -->
+  <ellipse cx="960" cy="340" rx="95" ry="70" fill="#D3D3D3" stroke="#A9A9A9" stroke-width="3" filter="url(#shadow)"/>
+  
+  <!-- Head details -->
+  <rect x="870" y="320" width="180" height="15" fill="#C0C0C0" rx="5"/>
+  
+  <!-- Windmill Blades -->
+  <g class="blade-group">
+    <!-- Blade 1 - Top -->
+    <g>
+      <ellipse cx="960" cy="180" rx="35" ry="110" fill="#FFFFFF" stroke="#E8E8E8" stroke-width="2" filter="url(#shadow)"/>
+      <ellipse cx="960" cy="185" rx="30" ry="100" fill="#F5F5F5"/>
+    </g>
+    
+    <!-- Blade 2 - Right -->
+    <g transform="rotate(90 960 340)">
+      <ellipse cx="960" cy="180" rx="35" ry="110" fill="#F0F0F0" stroke="#E8E8E8" stroke-width="2" filter="url(#shadow)"/>
+      <ellipse cx="960" cy="185" rx="30" ry="100" fill="#FAFAFA"/>
+    </g>
+    
+    <!-- Blade 3 - Bottom -->
+    <g transform="rotate(180 960 340)">
+      <ellipse cx="960" cy="180" rx="35" ry="110" fill="#FFFFFF" stroke="#E8E8E8" stroke-width="2" filter="url(#shadow)"/>
+      <ellipse cx="960" cy="185" rx="30" ry="100" fill="#F5F5F5"/>
+    </g>
+    
+    <!-- Blade 4 - Left -->
+    <g transform="rotate(270 960 340)">
+      <ellipse cx="960" cy="180" rx="35" ry="110" fill="#F0F0F0" stroke="#E8E8E8" stroke-width="2" filter="url(#shadow)"/>
+      <ellipse cx="960" cy="185" rx="30" ry="100" fill="#FAFAFA"/>
+    </g>
+  </g>
+  
+  <!-- Blade center hub -->
+  <circle cx="960" cy="340" r="30" fill="#FF6B35" stroke="#D94E1F" stroke-width="3" filter="url(#shadow)"/>
+  <circle cx="960" cy="340" r="20" fill="#FF8C42"/>
+  <circle cx="960" cy="340" r="10" fill="#333333"/>
+  
+  <!-- Base platform -->
+  <rect x="920" y="745" width="80" height="15" fill="#696969" stroke="#555555" stroke-width="1"/>
+  
+  <!-- Grass tufts for detail -->
+  <g fill="#2d5016" opacity="0.6">
+    <polygon points="400,700 405,690 410,700"/>
+    <polygon points="450,710 455,695 460,710"/>
+    <polygon points="1400,705 1405,690 1410,705"/>
+    <polygon points="1500,715 1505,700 1510,715"/>
+  </g>
+</svg>

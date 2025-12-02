@@ -1,0 +1,81 @@
+<svg viewBox="0 0 1024 600" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="1024" height="600" fill="#f5f5f5"/>
+  
+  <!-- Header -->
+  <rect width="1024" height="80" fill="#ffffff" stroke="#e0e0e0" stroke-width="1"/>
+  <circle cx="60" cy="40" r="25" fill="#7c3aed"/>
+  <text x="100" y="50" font-size="28" font-weight="bold" fill="#333">Grid Management</text>
+  <text x="100" y="70" font-size="14" fill="#999">Power Distribution Dashboard</text>
+  
+  <!-- System Status -->
+  <circle cx="970" cy="30" r="8" fill="#4caf50"/>
+  <text x="880" y="35" font-size="12" fill="#666">System Status</text>
+  <text x="900" y="50" font-size="12" fill="#4caf50" font-weight="bold">Online</text>
+  
+  <!-- Grid Load Card -->
+  <rect x="36" y="100" width="232" height="130" rx="8" fill="#7c3aed" stroke="#7c3aed" stroke-width="1"/>
+  <circle cx="60" cy="125" r="15" fill="#ffffff" opacity="0.3"/>
+  <text x="85" y="130" font-size="14" fill="#ffffff" font-weight="bold">Grid Load</text>
+  <text x="55" y="165" font-size="32" fill="#ffffff" font-weight="bold">1,245 MW</text>
+  <text x="55" y="185" font-size="12" fill="#ffffff">Current Demand</text>
+  
+  <!-- Frequency Card -->
+  <rect x="288" y="100" width="232" height="130" rx="8" fill="#ffffff" stroke="#e0e0e0" stroke-width="1"/>
+  <text x="310" y="130" font-size="14" fill="#666" font-weight="bold">Grid Frequency</text>
+  <text x="310" y="175" font-size="32" fill="#7c3aed" font-weight="bold">50.02 Hz</text>
+  <text x="310" y="195" font-size="12" fill="#999">Stable</text>
+  
+  <!-- Voltage Card -->
+  <rect x="540" y="100" width="232" height="130" rx="8" fill="#ffffff" stroke="#e0e0e0" stroke-width="1"/>
+  <text x="562" y="130" font-size="14" fill="#666" font-weight="bold">Voltage Level</text>
+  <text x="562" y="175" font-size="32" fill="#4caf50" font-weight="bold">230 kV</text>
+  <text x="562" y="195" font-size="12" fill="#999">Nominal</text>
+  
+  <!-- Renewable % Card -->
+  <rect x="792" y="100" width="196" height="130" rx="8" fill="#ffffff" stroke="#e0e0e0" stroke-width="1"/>
+  <text x="814" y="130" font-size="14" fill="#666" font-weight="bold">Renewable %</text>
+  <text x="814" y="175" font-size="32" fill="#4caf50" font-weight="bold">42.5%</text>
+  <text x="814" y="195" font-size="12" fill="#999">Current Mix</text>
+  
+  <!-- Real-Time Load Chart -->
+  <rect x="36" y="260" width="500" height="320" rx="8" fill="#ffffff" stroke="#e0e0e0" stroke-width="1"/>
+  <text x="55" y="290" font-size="16" fill="#333" font-weight="bold">24-Hour Load Profile</text>
+  
+  <!-- Area Chart -->
+  <polygon points="100,450 130,430 160,400 190,370 220,350 250,340 280,350 310,380 340,420 370,450 400,460 430,450" 
+           fill="#7c3aed" opacity="0.2"/>
+  <polyline points="100,450 130,430 160,400 190,370 220,350 250,340 280,350 310,380 340,420 370,450 400,460 430,450" 
+            fill="none" stroke="#7c3aed" stroke-width="3"/>
+  
+  <!-- Grid lines -->
+  <line x1="80" y1="340" x2="450" y2="340" stroke="#e0e0e0" stroke-width="1" stroke-dasharray="5,5"/>
+  <line x1="80" y1="400" x2="450" y2="400" stroke="#e0e0e0" stroke-width="1" stroke-dasharray="5,5"/>
+  <line x1="80" y1="460" x2="450" y2="460" stroke="#e0e0e0" stroke-width="1" stroke-dasharray="5,5"/>
+  
+  <!-- Y-axis labels -->
+  <text x="70" y="345" font-size="10" fill="#999">1500 MW</text>
+  <text x="70" y="405" font-size="10" fill="#999">750 MW</text>
+  <text x="75" y="465" font-size="10" fill="#999">0 MW</text>
+  
+  <!-- Energy Source Distribution -->
+  <rect x="556" y="260" width="432" height="320" rx="8" fill="#ffffff" stroke="#e0e0e0" stroke-width="1"/>
+  <text x="575" y="290" font-size="16" fill="#333" font-weight="bold">Energy Source Distribution</text>
+  
+  <!-- Pie Chart -->
+  <circle cx="700" cy="420" r="80" fill="none" stroke="#e0e0e0" stroke-width="1"/>
+  
+  <!-- Pie segments -->
+  <path d="M 700 340 A 80 80 0 0 1 756.6 365 L 700 420 Z" fill="#4caf50" opacity="0.9"/>
+  <path d="M 756.6 365 A 80 80 0 0 1 780 420 L 700 420 Z" fill="#1e88e5" opacity="0.9"/>
+  <path d="M 780 420 A 80 80 0 0 1 700 500 L 700 420 Z" fill="#ff9800" opacity="0.9"/>
+  <path d="M 700 500 A 80 80 0 0 1 620 420 L 700 420 Z" fill="#7c3aed" opacity="0.9"/>
+  <path d="M 620 420 A 80 80 0 0 1 700 340 L 700 420 Z" fill="#f44336" opacity="0.9"/>
+  
+  <!-- Legend -->
+  <text x="820" y="360" font-size="12" fill="#4caf50" font-weight="bold">Renewable 42.5%</text>
+  <text x="820" y="385" font-size="12" fill="#1e88e5" font-weight="bold">Hydro 18%</text>
+  <text x="820" y="410" font-size="12" fill="#ff9800" font-weight="bold">Coal 22%</text>
+  <text x="820" y="435" font-size="12" fill="#7c3aed" font-weight="bold">Nuclear 12%</text>
+  <text x="820" y="460" font-size="12" fill="#f44336" font-weight="bold">Gas 5.5%</text>
+</svg>

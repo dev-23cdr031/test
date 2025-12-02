@@ -1,0 +1,202 @@
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#0066cc;stop-opacity:1" />
+      <stop offset="30%" style="stop-color:#3399ff;stop-opacity:1" />
+      <stop offset="70%" style="stop-color:#66ccff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#99ddff;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="groundGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#66bb33;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#55aa22;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#339900;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="towerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#cccccc;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#aaaaaa;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#888888;stop-opacity:1" />
+    </linearGradient>
+    
+    <filter id="blur">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="2" />
+    </filter>
+    
+    <filter id="shadow">
+      <feDropShadow dx="4" dy="4" stdDeviation="4" flood-opacity="0.4"/>
+    </filter>
+    
+    <style>
+      @keyframes spin {
+        0% { transform: rotate(0deg); }
+        100% { transform: rotate(360deg); }
+      }
+      .rotor {
+        animation: spin 3s linear infinite;
+        transform-origin: 960px 380px;
+      }
+    </style>
+  </defs>
+  
+  <!-- Sky -->
+  <rect width="1920" height="1080" fill="url(#skyGrad)"/>
+  
+  <!-- Background clouds -->
+  <g opacity="0.3" filter="url(#blur)">
+    <ellipse cx="300" cy="200" rx="150" ry="80" fill="#ffffff"/>
+    <ellipse cx="1600" cy="250" rx="180" ry="90" fill="#ffffff"/>
+    <ellipse cx="900" cy="150" rx="200" ry="100" fill="#ffffff"/>
+  </g>
+  
+  <!-- Mid-ground clouds -->
+  <g opacity="0.6">
+    <ellipse cx="200" cy="120" rx="120" ry="60" fill="#ffffff"/>
+    <ellipse cx="280" cy="100" rx="100" ry="50" fill="#ffffff"/>
+    <ellipse cx="140" cy="140" rx="80" ry="40" fill="#ffffff"/>
+    
+    <ellipse cx="1700" cy="180" rx="140" ry="70" fill="#ffffff"/>
+    <ellipse cx="1800" cy="160" rx="110" ry="55" fill="#ffffff"/>
+    <ellipse cx="1620" cy="200" rx="100" ry="50" fill="#ffffff"/>
+  </g>
+  
+  <!-- Sun -->
+  <defs>
+    <radialGradient id="sunGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#ffff99;stop-opacity:1" />
+      <stop offset="70%" style="stop-color:#ffdd00;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ff9900;stop-opacity:0.3" />
+    </radialGradient>
+  </defs>
+  <circle cx="1750" cy="140" r="80" fill="url(#sunGrad)"/>
+  
+  <!-- Ground -->
+  <rect y="700" width="1920" height="380" fill="url(#groundGrad)"/>
+  
+  <!-- Distant landscape -->
+  <ellipse cx="400" cy="680" rx="400" ry="120" fill="#559922" opacity="0.7"/>
+  <ellipse cx="1500" cy="700" rx="450" ry="140" fill="#448811" opacity="0.6"/>
+  
+  <!-- Windmill Tower - Main Structure -->
+  <g filter="url(#shadow)">
+    <!-- Tower base -->
+    <rect x="850" y="280" width="220" height="480" fill="url(#towerGrad)" stroke="#666666" stroke-width="2"/>
+    
+    <!-- Tower segments/panels -->
+    <rect x="850" y="280" width="220" height="30" fill="#999999" opacity="0.4"/>
+    <rect x="850" y="380" width="220" height="25" fill="#999999" opacity="0.3"/>
+    <rect x="850" y="500" width="220" height="25" fill="#999999" opacity="0.3"/>
+    <rect x="850" y="620" width="220" height="25" fill="#999999" opacity="0.3"/>
+    
+    <!-- Tower shading -->
+    <rect x="850" y="280" width="50" height="480" fill="#666666" opacity="0.2"/>
+  </g>
+  
+  <!-- Nacelle (Windmill Head) -->
+  <g filter="url(#shadow)">
+    <!-- Main nacelle body -->
+    <ellipse cx="960" cy="270" rx="110" ry="80" fill="#e8e8e8" stroke="#999999" stroke-width="3"/>
+    
+    <!-- Nacelle details -->
+    <rect x="860" y="240" width="200" height="20" fill="#d0d0d0" rx="8"/>
+    <rect x="880" y="235" width="160" height="12" fill="#c0c0c0" rx="6"/>
+    
+    <!-- Nacelle vents -->
+    <rect x="900" y="290" width="15" height="30" fill="#999999" opacity="0.5"/>
+    <rect x="1005" y="290" width="15" height="30" fill="#999999" opacity="0.5"/>
+  </g>
+  
+  <!-- Rotor Hub -->
+  <g filter="url(#shadow)">
+    <circle cx="960" cy="270" r="45" fill="#ff6b35" stroke="#cc3300" stroke-width="3"/>
+    <circle cx="960" cy="270" r="35" fill="#ff8c42"/>
+    <circle cx="960" cy="270" r="20" fill="#333333"/>
+    <circle cx="960" cy="270" r="12" fill="#111111"/>
+  </g>
+  
+  <!-- Windmill Blades - Rotating Group -->
+  <g class="rotor">
+    <!-- Blade 1 (Top) -->
+    <g>
+      <defs>
+        <linearGradient id="blade1" x1="0%" y1="0%" x2="100%" y2="0%">
+          <stop offset="0%" style="stop-color:#f5f5f5;stop-opacity:1" />
+          <stop offset="50%" style="stop-color:#ffffff;stop-opacity:1" />
+          <stop offset="100%" style="stop-color:#e0e0e0;stop-opacity:1" />
+        </linearGradient>
+      </defs>
+      <ellipse cx="960" cy="80" rx="40" ry="130" fill="url(#blade1)" stroke="#d0d0d0" stroke-width="2" filter="url(#shadow)"/>
+      <ellipse cx="960" cy="85" rx="35" ry="120" fill="#fafafa" opacity="0.7"/>
+    </g>
+    
+    <!-- Blade 2 (Right) -->
+    <g transform="rotate(90 960 270)">
+      <defs>
+        <linearGradient id="blade2" x1="0%" y1="0%" x2="100%" y2="0%">
+          <stop offset="0%" style="stop-color:#eeeeee;stop-opacity:1" />
+          <stop offset="50%" style="stop-color:#f8f8f8;stop-opacity:1" />
+          <stop offset="100%" style="stop-color:#d5d5d5;stop-opacity:1" />
+        </linearGradient>
+      </defs>
+      <ellipse cx="960" cy="80" rx="40" ry="130" fill="url(#blade2)" stroke="#d0d0d0" stroke-width="2" filter="url(#shadow)"/>
+      <ellipse cx="960" cy="85" rx="35" ry="120" fill="#f5f5f5" opacity="0.6"/>
+    </g>
+    
+    <!-- Blade 3 (Bottom) -->
+    <g transform="rotate(180 960 270)">
+      <defs>
+        <linearGradient id="blade3" x1="0%" y1="0%" x2="100%" y2="0%">
+          <stop offset="0%" style="stop-color:#f5f5f5;stop-opacity:1" />
+          <stop offset="50%" style="stop-color:#ffffff;stop-opacity:1" />
+          <stop offset="100%" style="stop-color:#e0e0e0;stop-opacity:1" />
+        </linearGradient>
+      </defs>
+      <ellipse cx="960" cy="80" rx="40" ry="130" fill="url(#blade3)" stroke="#d0d0d0" stroke-width="2" filter="url(#shadow)"/>
+      <ellipse cx="960" cy="85" rx="35" ry="120" fill="#fafafa" opacity="0.7"/>
+    </g>
+    
+    <!-- Blade 4 (Left) -->
+    <g transform="rotate(270 960 270)">
+      <defs>
+        <linearGradient id="blade4" x1="0%" y1="0%" x2="100%" y2="0%">
+          <stop offset="0%" style="stop-color:#eeeeee;stop-opacity:1" />
+          <stop offset="50%" style="stop-color:#f8f8f8;stop-opacity:1" />
+          <stop offset="100%" style="stop-color:#d5d5d5;stop-opacity:1" />
+        </linearGradient>
+      </defs>
+      <ellipse cx="960" cy="80" rx="40" ry="130" fill="url(#blade4)" stroke="#d0d0d0" stroke-width="2" filter="url(#shadow)"/>
+      <ellipse cx="960" cy="85" rx="35" ry="120" fill="#f5f5f5" opacity="0.6"/>
+    </g>
+  </g>
+  
+  <!-- Blade tips detail -->
+  <g class="rotor">
+    <circle cx="960" cy="-50" r="8" fill="#ff6b35" opacity="0.8"/>
+    <circle cx="1070" cy="270" r="8" fill="#ff6b35" opacity="0.8"/>
+    <circle cx="960" cy="590" r="8" fill="#ff6b35" opacity="0.8"/>
+    <circle cx="850" cy="270" r="8" fill="#ff6b35" opacity="0.8"/>
+  </g>
+  
+  <!-- Tower base platform -->
+  <g filter="url(#shadow)">
+    <rect x="820" y="760" width="280" height="25" fill="#888888" stroke="#555555" stroke-width="2" rx="3"/>
+    <rect x="830" y="765" width="260" height="10" fill="#666666" opacity="0.6"/>
+  </g>
+  
+  <!-- Foreground grass -->
+  <g opacity="0.8">
+    <polygon points="100,750 120,700 140,750" fill="#2d5016"/>
+    <polygon points="200,760 220,710 240,760" fill="#2d5016"/>
+    <polygon points="1800,755 1820,705 1840,755" fill="#2d5016"/>
+    <polygon points="1700,765 1720,715 1740,765" fill="#2d5016"/>
+  </g>
+  
+  <!-- Vignette effect -->
+  <defs>
+    <radialGradient id="vignette" cx="50%" cy="50%" r="70%">
+      <stop offset="0%" style="stop-color:#000000;stop-opacity:0" />
+      <stop offset="100%" style="stop-color:#000000;stop-opacity:0.15" />
+    </radialGradient>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#vignette)"/>
+</svg>
